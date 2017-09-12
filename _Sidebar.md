@@ -4,6 +4,12 @@
 + [Configuration](wiki/Configuration)
 + [Modules](wiki/Modules)
 
+# Tests
+
++ Test suites
++ Tests
++ Single file Vue.js tests
+
 # Modules
 
 + DOM
@@ -13,4 +19,4 @@
 # Parsers
 
 + Default
-+ Vue
++ Vue.js
