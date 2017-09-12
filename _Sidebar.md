@@ -3,6 +3,7 @@
 + [Home](wiki/)
 + [Configuration](wiki/Configuration)
 + [Modules](wiki/Modules)
++ Parsers
 
 # Tests
 
