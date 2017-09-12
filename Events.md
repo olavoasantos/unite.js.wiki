@@ -19,3 +19,20 @@ By adding multiple code blocks, the functions will run in order:
 
   // on emit => Log: Ran 1st Ran 2nd
 ```
+
+## Registering Custom Events
+
+In case you wish to register your own custom events:
+
+```js
+  // Register event
+  unite.register("yourEvent");
+
+  // Add callback
+  unite.yourEvent(() => {
+    console.log("Your event was fired");
+  });
+
+  // Emitting
+  unite.$emit("yourEvent"); // => Log: Your event was fired
+```
