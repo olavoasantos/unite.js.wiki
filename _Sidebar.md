@@ -3,6 +3,7 @@
 + [Home](wiki)
 + [About](wiki/About)
 + [Configuration](wiki/Configuration)
++ [Events](wiki/Events)
 
 # Tests
 
