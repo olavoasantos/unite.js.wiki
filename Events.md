@@ -26,7 +26,7 @@ In case you wish to register your own custom events:
 
 ```js
   // Register event
-  unite.register("yourEvent");
+  unite.events.register("yourEvent");
 
   // Add callback
   unite.yourEvent(() => {
