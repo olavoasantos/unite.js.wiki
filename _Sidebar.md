@@ -1,4 +1,4 @@
-# Pages
+# Unite.js
 
 + [Home](wiki/)
 + [Configuration](wiki/Configuration)
