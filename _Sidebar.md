@@ -1,3 +1,9 @@
+# Pages
+
++ [Home](/wiki/)
++ Configuration
++ Modules
+
 # Modules
 
 + DOM
