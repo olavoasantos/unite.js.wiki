@@ -1,6 +1,6 @@
 # Pages
 
-+ [Home](/wiki/)
++ [Home](wiki/)
 + Configuration
 + Modules
 
