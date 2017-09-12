@@ -1,8 +1,8 @@
 # Pages
 
 + [Home](wiki/)
-+ Configuration
-+ Modules
++ [Configuration](wiki/Configuration)
++ [Modules](wiki/Modules)
 
 # Modules
 
