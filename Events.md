@@ -1,0 +1,21 @@
+Unite.js emits events during its lifecycle which you can hook into and add callbacks to be run at those specific moments.
+For instance, before running tests, Unite.js will fire the `beforeEachTest` event. To add your own code to be run before every test on the suite:
+
+```js
+  unite.beforeEachTest(() => {
+    // code to be run
+  });
+```
+
+By adding multiple code blocks, the functions will run in order:
+
+```js
+  unite.beforeEachTest(() => {
+    console.log("Ran 1st");
+  });
+  unite.beforeEachTest(() => {
+    console.log("Ran 2nd");
+  });
+
+  // on emit => Log: Ran 1st Ran 2nd
+```
