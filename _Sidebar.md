@@ -1,6 +1,6 @@
 # Unite.js
 
-+ [Home](wiki/)
++ [About](wiki/)
 + [Configuration](wiki/Configuration)
 
 # Tests
