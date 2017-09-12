@@ -26,7 +26,7 @@ In case you wish to register your own custom events:
 
 ```js
   // Register event
-  unite.events.register("yourEvent");
+  unite.$events.register("yourEvent");
 
   // Add callback
   unite.yourEvent(() => {
@@ -36,3 +36,5 @@ In case you wish to register your own custom events:
   // Emitting
   unite.$emit("yourEvent"); // => Log: Your event was fired
 ```
+
+Do not name your events as these reserved words: `$emit`, `$events`, `$config`, `__initializeEvents__`, `__initializeModules__`.
