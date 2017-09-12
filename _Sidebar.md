@@ -5,20 +5,20 @@
 
 # Tests
 
-+ [Home](wiki/Tests)
++ [Basics](wiki/Tests)
 + Test suites
 + Tests
 + Single file Vue.js tests
 
 # Modules
 
-+ [Home](wiki/Modules)
++ [Basics](wiki/Modules)
 + DOM
 + Assertions
 + Ajax spy
 
 # Parsers
 
-+ Parsers
++ Basics
 + Default
 + Vue.js
