@@ -1,4 +1,4 @@
-To overwrite Unite.js default configuration, create a `unite.config.json` file on your project root folder. Inside it, you can set the following properties:
+To overwrite Unite.js default configuration, create a `unite.config.json` file on your project root folder. Inside it, you can set the modules which will be used by your testing environment.
 
 ## dom
 
