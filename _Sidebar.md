@@ -4,7 +4,7 @@
 + Assertions
 + Ajax spy
 
-# Parser
+# Parsers
 
 + Default
 + Vue
