@@ -14,8 +14,8 @@
 # Modules
 
 + [Basics](wiki/Modules)
-+ DOM
 + Assertions
++ DOM
 + [Events](wiki/Events)
 
 # Drivers
