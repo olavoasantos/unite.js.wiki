@@ -7,7 +7,7 @@
 
 # Tests
 
-+ [Basics](wiki/Tests)
++ Basics
 + Test suites
 + Tests
 + Single file Vue.js tests
