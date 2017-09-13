@@ -3,7 +3,6 @@
 + [Home](wiki)
 + [About](wiki/About)
 + [Configuration](wiki/Configuration)
-+ [Events](wiki/Events)
 
 # Tests
 
@@ -17,7 +16,7 @@
 + [Basics](wiki/Modules)
 + DOM
 + Assertions
-+ Ajax spy
++ [Events](wiki/Events)
 
 # Drivers
 
