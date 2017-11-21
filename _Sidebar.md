@@ -1,8 +1,8 @@
 # Unite.js
 
-+ [Home](/)
-+ [About](/About)
-+ [Configuration](/Configuration)
++ [Home](https://github.com/olavoasantos/unite.js/wiki)
++ [About](https://github.com/olavoasantos/unite.js/wiki/About)
++ [Configuration](https://github.com/olavoasantos/unite.js/wiki/Configuration)
 
 # Tests
 
