@@ -1,8 +1,8 @@
 # Unite.js
 
-+ [Home](wiki)
-+ [About](wiki/About)
-+ [Configuration](wiki/Configuration)
++ [Home](/)
++ [About](/About)
++ [Configuration](/Configuration)
 
 # Tests
 
@@ -13,10 +13,10 @@
 
 # Modules
 
-+ [Basics](wiki/Modules)
++ [Basics](/Modules)
 + Assertions
 + DOM
-+ [Events](wiki/Events)
++ [Events](/Events)
 
 # Drivers
 
