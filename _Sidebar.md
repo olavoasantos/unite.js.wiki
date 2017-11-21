@@ -13,10 +13,10 @@
 
 # Modules
 
-+ [Basics](/Modules)
++ [Basics](https://github.com/olavoasantos/unite.js/wiki/Modules)
 + Assertions
 + DOM
-+ [Events](/Events)
++ [Events](https://github.com/olavoasantos/unite.js/wiki/Events)
 
 # Drivers
 
